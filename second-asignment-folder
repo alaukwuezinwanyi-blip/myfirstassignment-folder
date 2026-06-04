@@ -1,0 +1,38 @@
+list1 = []
+list2 = []
+
+print("enter items for List 1")
+
+while True:
+    item = input("Enter an item: ")
+    list1.append(item)
+    
+    done = input("Are you through? (yes/no): ").lower()
+    
+    if done == "yes":
+        break
+
+print("\nEnter items for List 2")
+
+while True:
+    item = input("Enter an item: ")
+    list2.append(item)
+    
+    done = input("Are you through? (yes/no): ").lower()
+    
+    if done == "yes":
+        break
+
+if len(list1) != len(list2):
+    print("Length of lists don't match")
+else:
+    print("Lengths match. Proceeding")
+    
+    print(".")
+    print(".")
+    print(".")
+        
+    my_dict = dict(zip(list1, list2))
+        
+    print("\nDictionary Created:")
+    print(my_dict)
